@@ -11,7 +11,10 @@ import {
   type PlanType,
 } from "@/types/database";
 
-/** Hard-coded platform owners; can extend via ADMIN_EMAILS env (comma-separated). */
+/**
+ * Hard-coded platform owners (SSOT with NovaOS `platform-admin.ts`).
+ * Always union with ADMIN_EMAILS env — never let env alone drop the owner.
+ */
 const BUILTIN_ADMIN_EMAILS = ["archer0965@gmail.com"];
 
 /** Internal / demo accounts never counted in ops stats or revenue. */
