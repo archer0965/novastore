@@ -293,11 +293,11 @@ export const PRICING_CONFIG = {
   currency: "NTD",
   freeTrial: {
     enabled: true,
-    durationDays: 7,
+    durationDays: 14,
     description:
-      "於後台點「開始免費試用七天」後開通全功能，倒數 7 天（註冊本身不會開始試用）",
+      "於後台點「開始免費試用 14 天」後開通全功能，倒數 14 天（註冊本身不會開始試用）",
     /** Dashboard CTA label */
-    startButtonLabel: "開始免費試用七天",
+    startButtonLabel: "開始免費試用 14 天",
   },
   /**
    * 早鳥（本站獨立名額）：後台點開始試用時占用；限量前 N 名。
@@ -305,10 +305,10 @@ export const PRICING_CONFIG = {
    */
   signupEarlyBird: {
     maxUsers: 15,
-    trialDays: 7,
+    trialDays: 14,
     label: "早鳥優惠",
     description:
-      "早鳥限定 15 名：後台開始試用後享 7 天全功能，續約終身月繳 9 折、半年 85 折、整年 8 折",
+      "早鳥限定 15 名：後台開始試用後享 14 天全功能，續約終身月繳 9 折、半年 85 折、整年 8 折",
     discountTier: "signup_early_bird" as const,
     cycleMultipliers: {
       monthly: 0.9,

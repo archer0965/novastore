@@ -62,7 +62,7 @@ export default function TermsPage() {
           </li>
           <li>
             {PLAN_CATALOG.pro.name}
-            （含既有 unlimited／旗艦訂戶，權益對齊主站）：含專業版所有功能，另含多賣場／數據分析與優先支援；月繳
+            （含既有無限版／旗艦訂戶，權益對齊主站）：含專業版所有功能，另含多賣場／數據分析與優先支援；月繳
             NT${PLAN_CATALOG.pro.prices.monthly.total}、年繳 NT$
             {PLAN_CATALOG.pro.prices.yearly.total}。
           </li>
